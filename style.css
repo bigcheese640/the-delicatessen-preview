@@ -5,6 +5,8 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "I
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
 a{color:var(--tom)}
 a:focus-visible,.btn:focus-visible,.callbar:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.visit a:focus-visible,.reviews a:focus-visible,.find a:focus-visible{outline-color:var(--green)}
+.hours-short{margin:-1rem 0 1.5rem;font-size:.9375rem}
 .preview{background:var(--ink);color:var(--paper);font-size:.8125rem;text-align:center;padding:.4rem 1rem}
 .preview a{color:var(--brass)}
 .wrap{display:block}
